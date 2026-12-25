@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صدقة جارية — دعاء واستغفار</title>
+  <meta name="description" content="صفحة صدقة جارية للدعاء والاستغفار والتسبيح عن روح الأحبّاء المتوفين، مع روابط مباشرة لكل شخص ومسبحة إلكترونية وأدعية مأثورة." />
+  <meta property="og:title" content="صدقة جارية — دعاء واستغفار" />
+  <meta property="og:description" content="شارك معنا في الاستغفار والدعاء بالرحمة والمغفرة للأحبّاء المتوفين." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-pattern" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- الشريط العلوي -->
+    <header class="topbar">
+      <a href="#people" class="brand-mark" id="brandHomeLink">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </span>
+        <span id="brandTitle">صدقة جارية</span>
+      </a>
+
+      <div class="topbar-actions">
+        <button class="btn btn-sm" id="openAdminBtn" type="button" title="تعديل الأسماء والصور">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="3"/>
+            <circle cx="8.5" cy="8.5" r="1.5"/>
+            <path d="M21 15l-5-5L5 21"/>
+          </svg>
+          <span>إدارة الصور والأسماء</span>
+        </button>
+
+        <button class="btn btn-primary btn-sm" id="openShareBtn" type="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="18" cy="5" r="3"/>
+            <circle cx="6" cy="12" r="3"/>
+            <circle cx="18" cy="19" r="3"/>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+          </svg>
+          <span>مشاركة الرابط</span>
+        </button>
+
+        <button class="btn btn-icon" id="themeToggleBtn" type="button" aria-label="تبديل المظهر الليلي والنهاري" title="تبديل المظهر">
+          <svg id="themeIconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- الترويسة الرئيسية -->
+    <section class="hero" id="mainHero">
+      <p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+      <h1 id="heroTitle">صدقة جارية — دعاء واستغفار</h1>
+      <p class="hero-subtitle" id="heroSubtitle">
+        اللهم اجعل هذا العمل خالصاً لوجهك الكريم، ونوراً ورحمةً ومغفرةً لهم جميعاً
+      </p>
+
+      <div class="ayah-banner">
+        <p class="ayah-text" id="heroVerse">
+          ﴿ وَمَا تُقَدِّمُوا لِأَنفُسِكُم مِّنْ خَيْرٍ تَجِدُوهُ عِندَ اللَّهِ هُوَ خَيْرًا وَأَعْظَمَ أَجْرًا ﴾
+        </p>
+        <div class="ayah-source" id="heroVerseSource">سورة المزّمّل — آية 20</div>
+      </div>
+
+      <div class="stats-strip" aria-label="إحصائيات الاستغفار">
+        <div class="stat-box">
+          <div class="stat-num" id="statPeopleCount">11</div>
+          <div class="stat-label">من الأحبّاء</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="statTotalTasbeeh">0</div>
+          <div class="stat-label">تسبيحة واستغفار</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="statTotalAmeen">0</div>
+          <div class="stat-label">دعوة وتأمين</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- التبويبات -->
+    <nav class="tabs-wrap" aria-label="أقسام الصفحة">
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" role="tab" data-tab="people" id="tabPeople" type="button">الأحبّاء (11)</button>
+        <button class="tab-btn" role="tab" data-tab="tasbeeh" id="tabTasbeeh" type="button">الاستغفار والمسبحة</button>
+        <button class="tab-btn" role="tab" data-tab="duas" id="tabDuas" type="button">الأدعية</button>
+        <button class="tab-btn" role="tab" data-tab="quran" id="tabQuran" type="button">السور والأذكار</button>
+      </div>
+    </nav>
+
+    <main>
+      <!-- قسم عرض الـ 11 شخصاً -->
+      <section class="view-panel active" id="view-people">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">صفحات الأحبّاء رحمهم الله</h2>
+            <p class="section-desc">اضغط على أي شخص لفتح صفحته الخاصة بالصورة والأدعية والمسبحة، أو انسخ رابطه المباشر لمشاركته.</p>
+          </div>
+          <button class="btn btn-gold btn-sm" id="quickShareAllBtn" type="button">مشاركة رابط الجميع</button>
+        </div>
+
+        <div class="people-grid" id="peopleGrid"></div>
+      </section>
+
+      <!-- قسم الصفحة الفردية لشخص واحد -->
+      <section class="view-panel" id="view-profile">
+        <div class="profile-nav-bar">
+          <button class="btn btn-sm" id="backToAllBtn" type="button">→ العودة إلى جميع الأحبّاء (11)</button>
+          <span class="person-tasbeeh-pill" style="margin:0;" id="profileBadgeIndex">1 من 11</span>
+        </div>
+
+        <article class="profile-hero">
+          <div class="profile-portrait-lg" id="profilePortrait"></div>
+          <h2 class="profile-name" id="profileName">—</h2>
+          <p class="profile-blessing" id="profileBlessing">رحمه الله وأسكنه فسيح جناته</p>
+          <p class="profile-meta" id="profileRelation"></p>
+          <p class="profile-date" id="profileDate"></p>
+
+          <div class="profile-actions">
+            <button class="btn btn-whatsapp" id="profileWhatsappBtn" type="button">مشاركة عبر واتساب</button>
+            <button class="btn btn-primary" id="profileCopyLinkBtn" type="button">نسخ رابط هذه الصفحة</button>
+          </div>
+        </article>
+
+        <div class="profile-split">
+          <div class="tasbeeh-card" id="profileTasbeehHost"></div>
+          <div>
+            <div class="section-header" style="margin-bottom:14px;">
+              <div>
+                <h3 class="section-title" style="font-size:1.4rem;">أدعية مختارة</h3>
+                <p class="section-desc" id="profileDuasSubtitle">بنية الرحمة والمغفرة</p>
+              </div>
+            </div>
+            <div class="duas-grid" style="grid-template-columns:1fr;" id="profileDuasGrid"></div>
+          </div>
+        </div>
+
+        <div class="person-switcher">
+          <button class="btn btn-sm" id="prevPersonBtn" type="button">→ الشخص السابق</button>
+          <button class="btn btn-sm" id="nextPersonBtn" type="button">الشخص التالي ←</button>
+        </div>
+      </section>
+
+      <!-- قسم المسبحة والاستغفار -->
+      <section class="view-panel" id="view-tasbeeh">
+        <div class="tasbeeh-card standalone" id="mainTasbeehHost"></div>
+      </section>
+
+      <!-- قسم الأدعية -->
+      <section class="view-panel" id="view-duas">
+        <div class="dua-context-bar">
+          <div>
+            <strong>تخصيص صيغة الدعاء:</strong>
+            <span style="color:var(--text-secondary);"> تتغير الضمائر تلقائياً (له / لها / لهم) حسب الاختيار.</span>
+          </div>
+          <select class="select-field" id="duaPersonSelect" style="width:auto; min-width:200px;"></select>
+        </div>
+
+        <div class="duas-grid" id="duasGrid"></div>
+      </section>
+
+      <!-- قسم السور والأذكار -->
+      <section class="view-panel" id="view-quran">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">سور وآيات للصدقة الجارية</h2>
+            <p class="section-desc">اقرأها بنية إهداء ثوابها للأحبّاء المتوفين، وتذكّر أن الدعاء والاستغفار يصلهم بإذن الله.</p>
+          </div>
+        </div>
+        <div class="surahs-grid" id="surahsGrid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>اللهم اغفر للمؤمنين والمؤمنات، والمسلمين والمسلمات، الأحياء منهم والأموات.</p>
+      <p>شارك الرابط مع الأصدقاء ليكون <strong>صدقة جارية</strong> لا ينقطع أجرها بإذن الله.</p>
+    </footer>
+  </div>
+
+  <!-- نافذة مشاركة الرابط -->
+  <div class="modal-backdrop" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="shareModalTitle">مشاركة رابط الصفحة</h2>
+        <button class="btn btn-icon btn-sm" id="closeShareModalBtn" type="button" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="modal-body">
+        <label class="field-label" for="shareTargetSelect">ماذا تريد أن تشارك؟</label>
+        <select class="select-field" id="shareTargetSelect" style="margin-bottom:14px;"></select>
+
+        <label class="field-label" for="shareLinkInput">الرابط المباشر</label>
+        <div class="link-box">
+          <input class="input" id="shareLinkInput" type="text" readonly />
+          <button class="btn btn-primary" id="copyShareLinkBtn" type="button">نسخ</button>
+        </div>
+
+        <label class="field-label" for="shareMessagePreview">نص الرسالة المقترح للمشاركة</label>
+        <textarea class="input" id="shareMessagePreview" rows="3" readonly style="margin-bottom:16px; resize:none;"></textarea>
+
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button class="btn btn-whatsapp" id="shareWhatsappModalBtn" type="button" style="flex:1;">إرسال عبر واتساب</button>
+          <button class="btn" id="nativeShareBtn" type="button" style="flex:1; display:none;">مشاركة عبر التطبيقات</button>
+        </div>
+
+        <div class="notice-box" id="localFileShareHint" style="margin-top:16px; margin-bottom:0; display:none;">
+          أنت تفتح الصفحة حالياً من ملف محلي على جهازك. ليفتح الأصدقاء الرابط من هواتفهم، ارفع مجلد الصفحة مجاناً على <strong>Netlify Drop</strong> أو <strong>GitHub Pages</strong> لتحصل على رابط إنترنت دائم (https://...).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- نافذة إدارة الصور والأسماء -->
+  <div class="modal-backdrop" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+    <div class="modal modal-lg">
+      <div class="modal-header">
+        <h2 id="adminModalTitle">إدارة الـ 11 شخصاً والصور</h2>
+        <button class="btn btn-icon btn-sm" id="closeAdminModalBtn" type="button" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="notice-box">
+          <strong>معلومة مهمة للمشاركة مع الأصدقاء:</strong>
+          التعديلات والصور التي ترفعها هنا تُحفظ تلقائياً في متصفحك للمعاينة. لكي يرى كل الأصدقاء الصور والأسماء عبر الرابط، اضغط على زر <strong>«تصدير ملف data.js»</strong> بالأسفل واستبدل به الملف الموجود في مجلد الموقع قبل رفعه.
+          <br />
+          كما يمكنك بدلاً من ذلك وضع الصور مباشرةً داخل مجلد <code>images</code> بأسماء <code>1.jpg</code> إلى <code>11.jpg</code>.
+        </div>
+
+        <div class="admin-list" id="adminList"></div>
+      </div>
+      <div class="modal-footer">
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="btn btn-primary btn-sm" id="saveAdminBtn" type="button">حفظ التعديلات محلياً</button>
+          <button class="btn btn-gold btn-sm" id="exportDataJsBtn" type="button">تصدير ملف data.js</button>
+        </div>
+        <button class="btn btn-danger btn-sm" id="resetAdminBtn" type="button">استعادة الافتراضي</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
